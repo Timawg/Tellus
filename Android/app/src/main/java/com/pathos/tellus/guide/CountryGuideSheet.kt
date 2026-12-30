@@ -3,7 +3,6 @@ package com.pathos.tellus.guide
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -390,6 +389,7 @@ private fun NeighboursSection(neighbours: List<Country>, onSelect: (Country) -> 
                 Surface(
                     shape = CircleShape,
                     color = MaterialTheme.colorScheme.surfaceContainerHigh,
+                    contentColor = MaterialTheme.colorScheme.onSurface,
                     modifier = Modifier.clickable(
                         role = Role.Button,
                         onClickLabel = "Show on the map",
