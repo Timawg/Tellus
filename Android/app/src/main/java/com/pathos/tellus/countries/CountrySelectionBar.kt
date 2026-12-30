@@ -78,6 +78,7 @@ fun CountrySelectionBar(
             .padding(16.dp),
         shape = shape,
         color = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.92f),
+        contentColor = MaterialTheme.colorScheme.onSurface,
         // No shadow: it would show through the translucent background.
         tonalElevation = 3.dp,
     ) {
